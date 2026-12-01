@@ -1,0 +1,31 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #fdf2f8;
+  border-bottom: 1px solid #fbcfe8;
+}
+
+.header-logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #be185d;
+  text-decoration: none;
+}
+
+.header-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.header-nav a {
+  color: #374151;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.header-nav a.active {
+  color: #be185d;
+  border-bottom: 2px solid #be185d;
+}
