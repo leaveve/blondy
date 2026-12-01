@@ -1,0 +1,58 @@
+.retour {
+  color: #6b7280;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.produit-contenu {
+  display: flex;
+  gap: 48px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.produit-visuel {
+  width: 380px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.produit-infos {
+  flex: 1;
+  min-width: 260px;
+}
+
+.produit-categorie {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #be185d;
+  letter-spacing: 1px;
+}
+
+.produit-infos h1 {
+  margin: 8px 0;
+}
+
+.produit-note {
+  color: #f59e0b;
+  margin: 0;
+}
+
+.produit-prix {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.produit-bouton {
+  width: 100%;
+  max-width: 320px;
+  padding: 12px;
+  background: #111;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.produit-bouton:hover {
+  background: #be185d;
+}

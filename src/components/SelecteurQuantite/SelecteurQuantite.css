@@ -1,0 +1,21 @@
+.selecteur-quantite {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.selecteur-quantite button {
+  width: 36px;
+  height: 36px;
+  background: white;
+  border: 1px solid #111;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.selecteur-quantite button:disabled {
+  border-color: #d1d5db;
+  color: #d1d5db;
+  cursor: not-allowed;
+}
