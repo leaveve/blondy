@@ -11,8 +11,8 @@ puis j'ai commencé par la creation du projet avc vite puis l'installation de re
 # 20/11 1er etape routing et squelette
 ce que j'ai fait ; 
 - Ajout de BrowserRouter dans main.js
-- création du composant header avc un meny navlink 
+- création du composant header avc un menu navlink 
 - creation de 2 pages vide PageAccueil et PageCatalogue 
-- déclaration des routes ans app.jsx 
+- déclaration des routes dans app.jsx 
 - nettoyage des styles par defaut de Vite 
 

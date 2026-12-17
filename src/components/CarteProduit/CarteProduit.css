@@ -19,16 +19,21 @@
 }
 
 .carte-bouton {
+  display: block;
   width: 100%;
+  box-sizing: border-box;
   padding: 10px;
-  background: white;
-  border: 1px solid #111;
+  background: #fce7f3;
+  color: #be185d;
+  border: 1px solid #be185d;
   font-size: 0.85rem;
+  text-decoration: none;
   cursor: pointer;
+  transition: background 0.2s, color 0.2s;
 }
 
 .carte-bouton:hover {
-  background: #111;
+  background: #be185d;
   color: white;
 }
 

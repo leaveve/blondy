@@ -1,0 +1,42 @@
+.ligne-panier {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f3d1dc;
+  flex-wrap: wrap;
+}
+
+.ligne-visuel {
+  width: 80px;
+  height: 80px;
+}
+
+.ligne-infos {
+  flex: 1;
+  min-width: 160px;
+}
+
+.ligne-infos h3 {
+  margin: 0 0 4px;
+}
+
+.ligne-infos p {
+  margin: 2px 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.ligne-total {
+  width: 80px;
+  text-align: right;
+  font-weight: 500;
+}
+
+.ligne-retirer {
+  background: none;
+  border: none;
+  color: #be185d;
+  text-decoration: underline;
+  cursor: pointer;
+}

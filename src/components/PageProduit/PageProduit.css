@@ -47,12 +47,14 @@
   width: 100%;
   max-width: 320px;
   padding: 12px;
-  background: #111;
-  color: white;
-  border: none;
+  background: #fce7f3;
+  color: #be185d;
+  border: 1px solid #be185d;
   cursor: pointer;
+  transition: background 0.2s, color 0.2s;
 }
 
 .produit-bouton:hover {
   background: #be185d;
+  color: white;
 }

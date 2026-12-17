@@ -14,7 +14,9 @@ function CarteProduit({ produit }) {
       <h3 className="carte-nom">{produit.nom}</h3>
       <p className="carte-prix">{produit.prix.toFixed(2)} €</p>
 
-      <button className="carte-bouton">Ajouter au panier</button>
+      <Link to={`/produit/${produit.id}`} className="carte-bouton">
+        Voir le produit
+      </Link>
     </div>
   );
 }

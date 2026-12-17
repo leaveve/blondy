@@ -1,0 +1,23 @@
+.resume-panier {
+  margin-top: 24px;
+  padding: 24px;
+  background: #fdf2f8;
+  max-width: 360px;
+  margin-left: auto;
+}
+
+.resume-panier p {
+  margin: 6px 0;
+}
+
+.resume-message {
+  color: #be185d;
+  font-weight: 500;
+}
+
+.resume-total {
+  font-size: 1.2rem;
+  font-weight: 500;
+  border-top: 1px solid #fbcfe8;
+  padding-top: 10px;
+}

@@ -5,12 +5,18 @@ import SelecteurTeinte from '../SelecteurTeinte/SelecteurTeinte.jsx';
 import SelecteurQuantite from '../SelecteurQuantite/SelecteurQuantite.jsx';
 import './PageProduit.css';
 
-function PageProduit() {
+function PageProduit({ onAjouterAuPanier }) {
   const { id } = useParams();
   const produit = produits.find(p => p.id === Number(id));
 
   const [teinteChoisie, setTeinteChoisie] = useState(produit ? produit.teintes[0].nom : "");
   const [quantite, setQuantite] = useState(1);
+  const [ajoute, setAjoute] = useState(false);
+
+  function ajouter() {
+    onAjouterAuPanier(produit.id, teinteChoisie, quantite);
+    setAjoute(true);
+  }
 
   if (!produit) {
     return (
@@ -47,7 +53,8 @@ function PageProduit() {
 
           <p>Total : {(produit.prix * quantite).toFixed(2)} €</p>
 
-          <button className="produit-bouton">Ajouter au panier</button>
+          <button className="produit-bouton" onClick={ajouter}>Ajouter au panier</button>
+          {ajoute && <p className="produit-confirmation">Ajouté au panier ✓</p>}
         </div>
       </div>
     </main>
