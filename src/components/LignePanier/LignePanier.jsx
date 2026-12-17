@@ -8,7 +8,11 @@ function LignePanier({ article, onModifierQuantite, onRetirer }) {
 
   return (
     <div className="ligne-panier">
-      <div className="ligne-visuel" style={{ backgroundColor: couleur }}></div>
+      {produit.image ? (
+        <img src={produit.image} alt={produit.nom} className="ligne-visuel" />
+      ) : (
+        <div className="ligne-visuel" style={{ backgroundColor: couleur }}></div>
+      )}
 
       <div className="ligne-infos">
         <h3>{produit.nom}</h3>

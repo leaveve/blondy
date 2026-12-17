@@ -34,7 +34,11 @@ function PageProduit({ onAjouterAuPanier }) {
       <Link to="/catalogue" className="retour">← Retour au catalogue</Link>
 
       <div className="produit-contenu">
-        <div className="produit-visuel" style={{ backgroundColor: couleur }}></div>
+        {produit.image ? (
+          <img src={produit.image} alt={produit.nom} className="produit-visuel" />
+        ) : (
+          <div className="produit-visuel" style={{ backgroundColor: couleur }}></div>
+        )}
 
         <div className="produit-infos">
           <span className="produit-categorie">{produit.categorie}</span>

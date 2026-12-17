@@ -41,3 +41,11 @@
   color: inherit;
   text-decoration: none;
 }
+
+.carte-visuel {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin-bottom: 14px;
+}
